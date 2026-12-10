@@ -2,6 +2,8 @@
 
 An educational user-based collaborative-filtering experiment. Similarity is Jaccard overlap of rated movie IDs; predictions are similarity-weighted neighbor ratings. It does not use rating-value similarity, production ranking or a trained ML model.
 
+It began as a three-person project for the CMP2003 Data Structures and Algorithms course (January 2023). The September 2026 maintenance pass described below replaced the original code with the current `ratings.h`, the two command-line programs and the checks.
+
 ## Build and run
 
 For a small runnable demonstration, use the **synthetic** files in `examples/`, not the historical root-level `train.csv`. After compiling below, run:
